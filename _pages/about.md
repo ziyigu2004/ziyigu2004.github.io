@@ -26,6 +26,9 @@ latest_posts:
   .home-publications article { margin-bottom: 1.7rem; }
   .home-publications h3 { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
   .home-publications article p { margin: 0.2rem 0; line-height: 1.55; }
+  .home-signature { margin: 4rem auto 5rem; text-align: center; }
+  .home-signature::before { content: ""; display: block; width: 3rem; margin: 0 auto 1.5rem; border-top: 1px solid currentColor; opacity: 0.45; }
+  .home-signature p { margin: 0; font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif; font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 600; letter-spacing: 0.1em; line-height: 2; }
   @media (max-width: 767px) {
     .home-grid { display: flex; flex-direction: column-reverse; gap: 2rem; }
     .home-profile { position: static; width: min(100%, 260px); }
@@ -63,4 +66,8 @@ latest_posts:
     <p><a href="mailto:heqiangqi@zju.edu.cn">Email</a></p>
     <p><a href="https://github.com/ziyigu2004">GitHub</a></p>
   </aside>
+</div>
+
+<div class="home-signature" lang="zh-CN">
+  <p>顾子诗才横八区，风情放诞如佚姝。</p>
 </div>
