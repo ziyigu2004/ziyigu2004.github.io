@@ -16,17 +16,16 @@ nav_order: 2
 </style>
 
 <div class="publication-list">
-  <h2>Journal</h2>
-  <article>
-    <h3>Diffusion-Based Noise-Adaptive Null-Space Channel Estimation for OFDM Systems</h3>
-    <p><strong>Heqiang Qi</strong>, Yirun Chen, Xiangming Meng, Chunxiao Jiang, Sheng Wu, Linling Kuang</p>
-    <p class="publication-links">IEEE Transactions on Vehicular Technology, 2026 | <a href="https://arxiv.org/abs/2607.03348">arXiv</a></p>
-  </article>
-
-  <h2>Conference</h2>
-  <article>
-    <h3>Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models</h3>
-    <p><strong>Heqiang Qi</strong>, Wei Huang, Mingyuan Bai, Xiangming Meng</p>
-    <p class="publication-links">Findings of EMNLP, 2026 | <a href="https://arxiv.org/abs/2605.29607">arXiv</a> | <a href="https://github.com/ziyigu2004/CLAD">Code</a></p>
-  </article>
+  {% assign publication_categories = 'Journal,Conference' | split: ',' %}
+  {% for category in publication_categories %}
+    <h2>{{ category }}</h2>
+    {% assign papers = site.data.publications | where: 'category', category %}
+    {% for paper in papers %}
+      <article>
+        <h3>{{ paper.title }}</h3>
+        <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong>Heqiang Qi</strong>' }}</p>
+        <p class="publication-links">{{ paper.venue }} | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+      </article>
+    {% endfor %}
+  {% endfor %}
 </div>
