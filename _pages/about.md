@@ -16,7 +16,7 @@ latest_posts:
   .post-header { display: none; }
   .home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
   .home-content { min-width: 0; }
-  .home-content h2 { margin: 0 0 1.2rem; font-size: 1.55rem; }
+  .home-content h2 { margin: 0 0 1.2rem; font-size: 1.55rem; font-weight: 700; }
   .home-content section + section { margin-top: 3.2rem; }
   .home-content p { line-height: 1.7; }
   .home-profile { position: sticky; top: 5.5rem; }
