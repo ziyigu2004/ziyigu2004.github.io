@@ -28,6 +28,8 @@ latest_posts:
   .home-publications article { margin-bottom: 1.7rem; }
   .home-publications h3 { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
   .home-publications article p { margin: 0.2rem 0; line-height: 1.55; }
+  .home-publications .publication-self, .home-publications .publication-venue { font-weight: 700; }
+  .home-publications .publication-self u { text-underline-offset: 0.12em; }
   .home-signature { margin: 4rem auto 5rem; text-align: center; }
   .home-signature::before { content: ""; display: block; width: 3rem; margin: 0 auto 1.5rem; border-top: 1px solid currentColor; opacity: 0.45; }
   .home-signature p { margin: 0; font-family: "Ma Shan Zheng Signature", "Songti SC", serif; font-size: 1.05rem; font-weight: 400; letter-spacing: 0.05em; line-height: 1.7; }
@@ -52,8 +54,8 @@ latest_posts:
       {% for paper in site.data.publications %}
         <article>
           <h3>{{ paper.title }}</h3>
-          <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong><u>Heqiang Qi</u></strong>' }}</p>
-          <p><strong>{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+          <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong class="publication-self"><u>Heqiang Qi</u></strong>' }}</p>
+          <p><strong class="publication-venue">{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
         </article>
       {% endfor %}
     </section>
