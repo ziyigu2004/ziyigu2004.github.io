@@ -12,6 +12,7 @@ latest_posts:
 ---
 
 <style>
+  @font-face { font-family: "Ma Shan Zheng Signature"; src: url("{{ '/assets/fonts/MaShanZheng-signature.woff2' | relative_url }}") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
   .post-header { display: none; }
   .home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
   .home-content { min-width: 0; }
@@ -28,7 +29,7 @@ latest_posts:
   .home-publications article p { margin: 0.2rem 0; line-height: 1.55; }
   .home-signature { margin: 4rem auto 5rem; text-align: center; }
   .home-signature::before { content: ""; display: block; width: 3rem; margin: 0 auto 1.5rem; border-top: 1px solid currentColor; opacity: 0.45; }
-  .home-signature p { margin: 0; font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif; font-size: clamp(1.15rem, 2.2vw, 1.45rem); font-weight: 600; letter-spacing: 0.1em; line-height: 2; }
+  .home-signature p { margin: 0; font-family: "Ma Shan Zheng Signature", "Songti SC", serif; font-size: 1.05rem; font-weight: 400; letter-spacing: 0.05em; line-height: 1.7; }
   @media (max-width: 767px) {
     .home-grid { display: flex; flex-direction: column-reverse; gap: 2rem; }
     .home-profile { position: static; width: min(100%, 260px); }
@@ -50,7 +51,7 @@ latest_posts:
       {% for paper in site.data.publications %}
         <article>
           <h3>{{ paper.title }}</h3>
-          <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong>Heqiang Qi</strong>' }}</p>
+          <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong><u>Heqiang Qi</u></strong>' }}</p>
           <p>{{ paper.venue }} | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
         </article>
       {% endfor %}
