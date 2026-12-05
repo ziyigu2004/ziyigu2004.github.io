@@ -60,7 +60,7 @@ latest_posts:
     <p>Zhejiang University</p>
     <p>Ph.D. Student @ ZJU</p>
     <p>Hangzhou, China</p>
-    <p><a href="mailto:heqiangqi@zju.edu.cn">Email (heqiangqi@zju.edu.cn)</a></p>
+    <p><a href="mailto:heqiangqi@zju.edu.cn">Email</a></p>
     <p><a href="https://github.com/ziyigu2004">GitHub</a></p>
   </aside>
 </div>
