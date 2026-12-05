@@ -1,12 +1,10 @@
-- category: Journal
-  title: Diffusion-Based Noise-Adaptive Null-Space Channel Estimation for OFDM Systems
+- title: Diffusion-Based Noise-Adaptive Null-Space Channel Estimation for OFDM Systems
   authors: Heqiang Qi, Yirun Chen, Xiangming Meng, Chunxiao Jiang, Sheng Wu, Linling Kuang
   venue: IEEE Transactions on Vehicular Technology, 2026
   arxiv: https://arxiv.org/abs/2607.03348
 
-- category: Conference
-  title: Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models
+- title: Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models
   authors: Heqiang Qi, Wei Huang, Mingyuan Bai, Xiangming Meng
-  venue: Findings of EMNLP, 2026
+  venue: EMNLP 2026 Findings
   arxiv: https://arxiv.org/abs/2605.29607
   code: https://github.com/ziyigu2004/CLAD
