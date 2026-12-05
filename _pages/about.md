@@ -14,9 +14,10 @@ latest_posts:
 <style>
   @font-face { font-family: "Ma Shan Zheng Signature"; src: url("{{ '/assets/fonts/MaShanZheng-signature.woff2' | relative_url }}") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
   .post-header { display: none; }
-  .home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+  .home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: clamp(2rem, 5vw, 4rem); align-items: start; font-family: "Trebuchet MS", Helvetica, sans-serif; }
+  .home-grid h1, .home-grid h2, .home-grid h3 { font-family: inherit; }
   .home-content { min-width: 0; }
-  .home-content h2 { margin: 0 0 1.2rem; font-size: 1.55rem; font-weight: 700; }
+  .home-content h2 { margin: 0 0 1.2rem; font-size: 1.4rem; font-weight: 700; }
   .home-content section + section { margin-top: 3.2rem; }
   .home-content p { line-height: 1.7; }
   .home-profile { position: sticky; top: 5.5rem; }

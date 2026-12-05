@@ -8,6 +8,7 @@ nav_order: 2
 ---
 
 <style>
+  .publication-list, .publication-list h2 { font-family: "Trebuchet MS", Helvetica, sans-serif; }
   .publication-list article { margin: 0 0 1.75rem; }
   .publication-list h2 { margin: 0 0 0.35rem; font-size: 1.1rem; font-weight: 600; line-height: 1.4; }
   .publication-list p { margin: 0.2rem 0; line-height: 1.55; }
