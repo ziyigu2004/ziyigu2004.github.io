@@ -5,6 +5,6 @@
 
 - title: Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models
   authors: Heqiang Qi, Wei Huang, Mingyuan Bai, Xiangming Meng
-  venue: EMNLP 2026 Findings
+  venue: EMNLP Findings, 2026
   arxiv: https://arxiv.org/abs/2605.29607
   code: https://github.com/ziyigu2004/CLAD

@@ -19,7 +19,7 @@ nav_order: 2
     <article>
       <h2>{{ paper.title }}</h2>
       <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong><u>Heqiang Qi</u></strong>' }}</p>
-      <p class="publication-links">{{ paper.venue }} | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+      <p class="publication-links"><strong>{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
     </article>
   {% endfor %}
 </div>

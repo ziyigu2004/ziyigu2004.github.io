@@ -52,7 +52,7 @@ latest_posts:
         <article>
           <h3>{{ paper.title }}</h3>
           <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong><u>Heqiang Qi</u></strong>' }}</p>
-          <p>{{ paper.venue }} | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+          <p><strong>{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
         </article>
       {% endfor %}
     </section>
