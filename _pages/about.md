@@ -20,6 +20,7 @@ latest_posts:
   .home-content h2 { margin: 0 0 1.2rem; font-size: 1.4rem; font-weight: 700; }
   .home-content section + section { margin-top: 3.2rem; }
   .home-content p { line-height: 1.7; }
+  .home-content #about strong { font-weight: 800; -webkit-text-stroke: 0.4px currentColor; }
   .home-profile { position: sticky; top: 5.5rem; }
   .home-profile img { display: block; width: 170px; max-width: 100%; height: auto; border-radius: 4px; }
   .home-profile h1 { margin: 1rem 0 0.45rem; font-size: 1.65rem; font-weight: 700; }
