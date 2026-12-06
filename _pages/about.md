@@ -44,9 +44,9 @@ latest_posts:
     <section id="about">
       <h2>About Me</h2>
       <p>I am a second-year Ph.D. student at Zhejiang University.</p>
-      <p>My research primarily focuses on **<strong>diffusion models and generative modeling</strong>**. My earlier work explored diffusion-based inverse problem solving, particularly in wireless channel estimation.</p>
+      <p>My research primarily focuses on <strong>diffusion models and generative modeling</strong>. My earlier work explored diffusion-based inverse problem solving, particularly in wireless channel estimation.</p>
       <p>I then shifted my focus to masked diffusion language models, with an emphasis on efficient inference and parallel decoding strategies.</p>
-      <p>Currently, I am exploring **<strong>continuous diffusion language models</strong>**, particularly efficient text generation through <strong>latent space compression</strong>.</p>
+      <p>Currently, I am exploring <strong>continuous diffusion language models</strong>, particularly efficient text generation through <strong>latent space compression</strong>.</p>
     </section>
 
     <section id="publications" class="home-publications">
