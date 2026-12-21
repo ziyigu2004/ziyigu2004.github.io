@@ -9,7 +9,17 @@ announcements:
   enabled: false
 latest_posts:
   enabled: false
+bibtex_by_arxiv:
+  "https://arxiv.org/abs/2607.03348": |-
+    @ARTICLE{Qi2026DANCE,
+      author  = {Qi, Heqiang and Chen, Yirun and Meng, Xiangming and Jiang, Chunxiao and Wu, Sheng and Kuang, Linling},
+      title   = {Diffusion-Based Noise-Adaptive Null-Space Channel Estimation for {OFDM} Systems},
+      journal = {IEEE Transactions on Vehicular Technology},
+      year    = {2026},
+      doi     = {10.1109/TVT.2026.3759641}
+    }
 ---
+
 
 <style>
   @font-face { font-family: "Ma Shan Zheng Signature"; src: url("{{ '/assets/fonts/MaShanZheng-signature.woff2' | relative_url }}") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
@@ -31,6 +41,11 @@ latest_posts:
   .home-publications article p { margin: 0.2rem 0; line-height: 1.55; }
   .home-publications .publication-self, .home-publications .publication-venue { font-weight: 700; }
   .home-publications .publication-self u { text-underline-offset: 0.12em; }
+  .home-publications .bibtex-toggle { border: 0; padding: 0; background: none; color: var(--global-theme-color); font: inherit; cursor: pointer; }
+  .home-publications .bibtex-toggle:hover { text-decoration: underline; }
+  .home-publications .bibtex pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 0.9rem 2.5rem 0.9rem 1rem; color: var(--global-text-color); }
+  .home-publications .bibtex code { color: inherit; }
+  .home-publications .bibtex .copy { opacity: 1; padding: 0.3rem 0.55rem; cursor: pointer; }
   .home-signature { margin: 4rem auto 5rem; text-align: center; }
   .home-signature::before { content: ""; display: block; width: 3rem; margin: 0 auto 1.5rem; border-top: 1px solid currentColor; opacity: 0.45; }
   .home-signature p { margin: 0; font-family: "Ma Shan Zheng Signature", "Songti SC", serif; font-size: 1.05rem; font-weight: 400; letter-spacing: 0.05em; line-height: 1.7; }
