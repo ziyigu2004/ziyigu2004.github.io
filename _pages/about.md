@@ -18,6 +18,15 @@ bibtex_by_arxiv:
       year    = {2026},
       doi     = {10.1109/TVT.2026.3759641}
     }
+  "https://arxiv.org/abs/2605.29607": |-
+    @inproceedings{Qi2026CLAD,
+      author    = {Qi, Heqiang and Huang, Wei and Bai, Mingyuan and Meng, Xiangming},
+      title     = {Cluster-Level Attention-Guided Parallel Decoding for Masked Diffusion Language Models},
+      booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+      year      = {2026},
+      pages     = {5785--5805},
+      doi       = {10.18653/2026.findings-emnlp.275}
+    }
 ---
 
 
