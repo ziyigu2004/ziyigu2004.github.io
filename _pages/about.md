@@ -71,7 +71,17 @@ bibtex_by_arxiv:
         <article>
           <h3>{{ paper.title }}</h3>
           <p>{{ paper.authors | replace: 'Heqiang Qi', '<strong class="publication-self"><u>Heqiang Qi</u></strong>' }}</p>
-          <p><strong class="publication-venue">{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+          {% assign citation = page.bibtex_by_arxiv[paper.arxiv] %}
+          <p>
+            <strong class="publication-venue">{{ paper.venue }}</strong> | <a href="{{ paper.arxiv }}">arXiv</a>{% if paper.code %} | <a href="{{ paper.code }}">Code</a>{% endif %}
+            {% if citation %}
+              | <button type="button" class="bibtex-toggle" aria-expanded="false" aria-controls="bibtex-{{ forloop.index }}"
+                  onclick="const panel = document.getElementById(this.getAttribute('aria-controls')); panel.hidden = !panel.hidden; this.setAttribute('aria-expanded', !panel.hidden)">BibTeX</button>
+            {% endif %}
+          </p>
+          {% if citation %}
+            <div class="bibtex" id="bibtex-{{ forloop.index }}" hidden><pre><code>{{ citation | escape }}</code></pre></div>
+          {% endif %}
         </article>
       {% endfor %}
     </section>
